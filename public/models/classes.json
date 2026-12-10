@@ -1,0 +1,40 @@
+{
+  "default_model": "efficientnet_b0_best.onnx",
+  "available_models": [
+    "efficientnet_b0_best.onnx",
+    "efficientnet_b0_final.onnx"
+  ],
+  "classes": [
+    "asinan_jakarta",
+    "ayam_betutu",
+    "ayam_bumbu_rujak",
+    "ayam_goreng",
+    "bakso",
+    "bebek_betutu",
+    "bika_ambon",
+    "bubur_manado",
+    "gado_gado",
+    "gudeg",
+    "gulai_ikan_mas",
+    "keladi",
+    "kerak_telor",
+    "klappertart",
+    "kolak",
+    "kue_lumpur",
+    "laksa_bogor",
+    "lumpia_semarang",
+    "mie_aceh",
+    "nagasari",
+    "nasi_goreng",
+    "nasi_padang",
+    "papeda",
+    "pempek",
+    "rawon",
+    "rendang",
+    "rujak_cingur",
+    "sate",
+    "soerabi",
+    "soto",
+    "tahu_telur"
+  ]
+}

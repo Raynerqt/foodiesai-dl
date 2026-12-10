@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DapurVision — Pengenal Makanan &amp; Resep Nusantara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.20.1/dist/ort.min.js"></script>
+</head>
+<body>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">🍲</div>
+        <div>
+          <span class="brand-title">DapurVision</span>
+          <span class="brand-sub">EfficientNet-B0 · 31 Kelas Makanan (ONNX Web)</span>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" aria-label="Navigasi utama">
+        <button class="nav-tab active" data-tab="detect" type="button">Deteksi Foto</button>
+        <button class="nav-tab" data-tab="catalog" type="button">Katalog 36 Resep</button>
+      </nav>
+
+      <div class="model-status" id="modelStatus">
+        <span class="status-dot"></span>
+        <span id="statusText">Memuat model ONNX...</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- TAB 1: DETEKSI FOTO -->
+    <section id="tab-detect" class="tab-panel active">
+      <div class="hero">
+        <span class="eyebrow">Computer Vision · Deep Learning Project</span>
+        <h1>Unggah Foto Makanan,<br />Dapatkan Resep Lengkapnya</h1>
+        <p class="hero-desc">
+          Masukkan gambar hidangan, model <strong>EfficientNet-B0 (ONNX)</strong> akan langsung mengenali
+          makanannya di browser dan menampilkan bahan serta langkah memasak secara otomatis.
+        </p>
+      </div>
+
+      <div class="workspace-grid">
+        <!-- KOLOM KIRI: UPLOAD & PREVIEW -->
+        <div class="card upload-card">
+          <div class="card-header">
+            <h2>1. Unggah Gambar Makanan</h2>
+            <div class="model-picker">
+              <label for="modelSelect">Model:</label>
+              <select id="modelSelect" aria-label="Pilih model ONNX">
+                <option value="efficientnet_b0_best.onnx">efficientnet_b0_best.onnx</option>
+              </select>
+            </div>
+          </div>
+
+          <div
+            id="dropZone"
+            class="drop-zone"
+            role="button"
+            tabindex="0"
+            aria-label="Klik atau seret gambar makanan ke sini"
+          >
+            <input
+              id="fileInput"
+              type="file"
+              accept="image/*"
+              hidden
+            />
+
+            <div id="dropPlaceholder" class="drop-placeholder">
+              <div class="upload-illustration" aria-hidden="true">📸</div>
+              <p class="drop-title">Tarik &amp; lepas foto makanan di sini</p>
+              <p class="drop-sub">atau klik untuk memilih file (JPG, PNG, WEBP) · Bisa juga Paste (Ctrl+V)</p>
+              <span class="btn btn-secondary">Pilih Gambar</span>
+            </div>
+
+            <div id="previewContainer" class="preview-container hidden">
+              <img id="previewImage" alt="Preview gambar makanan" />
+              <button id="clearBtn" class="clear-btn" type="button" title="Hapus gambar">✕</button>
+            </div>
+          </div>
+
+          <div class="upload-actions">
+            <button id="predictBtn" class="btn btn-primary" type="button" disabled>
+              <span class="btn-label">🔍 Analisis &amp; Cari Resep</span>
+            </button>
+          </div>
+
+          <div id="errorBox" class="alert alert-error hidden" role="alert"></div>
+
+          <div class="supported-classes-hint">
+            <span>Mendukung 31 jenis makanan di model:</span>
+            Rendang, Sate, Soto, Bakso, Gudeg, Pempek, Rawon, Nasi Goreng, Gado-Gado, Mie Aceh, dan 21 kuliner Nusantara lainnya.
+          </div>
+        </div>
+
+        <!-- KOLOM KANAN: HASIL PREDIKSI & RESEP -->
+        <div class="card result-card" id="resultCard">
+          <div id="emptyResult" class="empty-result">
+            <div class="empty-icon" aria-hidden="true">🧑‍🍳</div>
+            <h3>Siap Mengenali Hidanganmu</h3>
+            <p>
+              Unggah foto makanan di sebelah kiri lalu klik <strong>Analisis &amp; Cari Resep</strong>.
+              Hasil prediksi beserta daftar bahan dan cara membuatnya akan muncul di sini.
+            </p>
+          </div>
+
+          <div id="loadingResult" class="loading-result hidden">
+            <div class="spinner" aria-hidden="true"></div>
+            <h3>Menganalisis Gambar...</h3>
+            <p>Model EfficientNet-B0 sedang mengekstrak fitur visual di browser dan menghitung probabilitas 31 kelas.</p>
+          </div>
+
+          <div id="recipeResult" class="recipe-result hidden">
+            <div class="prediction-banner">
+              <div class="prediction-main">
+                <span class="badge-region" id="resRegion">Region</span>
+                <span class="badge-category" id="resCategory">Kategori</span>
+                <h2 id="resName">Nama Makanan</h2>
+                <p id="resDesc" class="recipe-desc"></p>
+              </div>
+              <div class="confidence-box">
+                <span class="confidence-label">Confidence</span>
+                <span class="confidence-value" id="resConfidence">0%</span>
+                <div class="confidence-bar">
+                  <div class="confidence-fill" id="resConfidenceBar"></div>
+                </div>
+                <span class="model-meta" id="resModelMeta"></span>
+              </div>
+            </div>
+
+            <div class="alternatives-section">
+              <span class="alt-title">Top-3 Prediksi Model (klik untuk lihat resep lain):</span>
+              <div id="alternativesList" class="alternatives-list"></div>
+            </div>
+
+            <div class="recipe-meta-grid">
+              <div class="meta-item">
+                <span class="meta-label">Persiapan</span>
+                <strong id="resPrep">-</strong>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Waktu Masak</span>
+                <strong id="resCook">-</strong>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Porsi</span>
+                <strong id="resServings">-</strong>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Tingkat</span>
+                <strong id="resDifficulty">-</strong>
+              </div>
+            </div>
+
+            <div class="recipe-columns">
+              <div class="recipe-block">
+                <h3>🛒 Bahan-bahan</h3>
+                <ul id="resIngredients" class="ingredients-list"></ul>
+              </div>
+
+              <div class="recipe-block">
+                <h3>🔥 Langkah Pembuatan</h3>
+                <ol id="resSteps" class="steps-list"></ol>
+              </div>
+            </div>
+
+            <div id="resTipBox" class="tip-box">
+              <strong>💡 Tips Memasak:</strong>
+              <span id="resTip"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: KATALOG RESEP -->
+    <section id="tab-catalog" class="tab-panel">
+      <div class="catalog-header">
+        <div>
+          <h2>Katalog 36 Resep Makanan</h2>
+          <p>Daftar lengkap resep makanan Nusantara dan internasional yang tersedia di DapurVision.</p>
+        </div>
+        <div class="catalog-controls">
+          <input
+            id="catalogSearch"
+            type="search"
+            class="search-input"
+            placeholder="Cari makanan atau daerah..."
+            aria-label="Cari resep"
+          />
+          <select id="categoryFilter" class="filter-select" aria-label="Filter kategori">
+            <option value="ALL">Semua Kategori</option>
+            <option value="Makanan Utama">Makanan Utama</option>
+            <option value="Sup &amp; Berkuah">Sup &amp; Berkuah</option>
+            <option value="Jajanan &amp; Kue">Jajanan &amp; Kue</option>
+            <option value="Salad &amp; Segar">Salad &amp; Segar</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="catalogGrid" class="catalog-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>DapurVision · Project Deep Learning Computer Vision (EfficientNet-B0 ONNX Web)</span>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

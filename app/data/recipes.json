@@ -1,0 +1,988 @@
+{
+  "asinan_jakarta": {
+    "index": 0,
+    "name": "Asinan Jakarta",
+    "region": "DKI Jakarta",
+    "category": "Salad & Segar",
+    "prep_time": "25 menit",
+    "cook_time": "10 menit",
+    "servings": "4 porsi",
+    "difficulty": "Mudah",
+    "description": "Hidangan segar khas Betawi berisi irisan sayuran atau buah yang disiram kuah bumbu kacang asam manis pedas, disajikan dengan kerupuk mi kuning dan kacang goreng.",
+    "ingredients": [
+      "150 gr kol, iris tipis",
+      "150 gr taoge, bersihkan akarnya",
+      "1 buah timun, potong dadu",
+      "100 gr sawi asin, iris kecil",
+      "200 gr tahu putih, kukus lalu potong dadu",
+      "100 gr kacang tanah goreng",
+      "Kerupuk mi kuning secukupnya",
+      "100 gr kacang tanah sangrai/goreng (untuk bumbu)",
+      "5 buah cabai merah keriting & 3 cabai rawit",
+      "80 gr gula merah, sisir",
+      "2 sdm cuka makan / air asam jawa",
+      "1 sdt ebi sangrai (opsional), 1 sdt garam, 300 ml air hangat"
+    ],
+    "steps": [
+      "Haluskan kacang tanah goreng, cabai merah, cabai rawit, ebi, dan garam.",
+      "Rebus air bersama gula merah hingga larut, masukkan bumbu halus lalu masak sebentar hingga sedikit mengental. Angkat, dinginkan, lalu tambahkan cuka/air asam jawa.",
+      "Tata kol, taoge, timun, sawi asin, dan potongan tahu di dalam mangkuk.",
+      "Siram dengan kuah bumbu kacang yang sudah dingin.",
+      "Taburi kacang tanah goreng utuh dan sajikan bersama remukan kerupuk mi kuning."
+    ],
+    "tips": "Dinginkan kuah di kulkas selama 1-2 jam sebelum disajikan agar rasa asam, manis, dan pedasnya lebih segar."
+  },
+  "ayam_betutu": {
+    "index": 1,
+    "name": "Ayam Betutu",
+    "region": "Bali",
+    "category": "Makanan Utama",
+    "prep_time": "30 menit",
+    "cook_time": "90 menit",
+    "servings": "4-5 porsi",
+    "difficulty": "Sedang",
+    "description": "Ayam khas Bali yang dimasak utuh atau potongan besar dengan base genep (bumbu rempah lengkap khas Bali) hingga empuk dan aromanya meresap ke tulang.",
+    "ingredients": [
+      "1 ekor ayam kampung (± 1 kg), bersihkan",
+      "10 butir bawang merah & 6 siung bawang putih",
+      "5 buah cabai merah besar & 8 cabai rawit merah",
+      "4 cm kunyit, 3 cm jahe, 3 cm lengkuas, 3 cm kencur (bakar sebentar)",
+      "4 butir kemiri sangrai & 1 sdt ketumbar sangrai",
+      "1 sdt terasi bakar, 1/2 sdt merica",
+      "3 batang serai (memarkan), 4 lembar daun jeruk, 2 lembar daun salam",
+      "2 sdm minyak kelapa / minyak goreng, garam & gula merah secukupnya",
+      "Daun pisang untuk membungkus (opsional)"
+    ],
+    "steps": [
+      "Cincang kasar atau ulek setengah halus semua bumbu (bawang, cabai, kunyit, jahe, lengkuas, kencur, kemiri, ketumbar, terasi) lalu tumis dengan minyak kelapa bersama serai, daun jeruk, dan daun salam hingga harum.",
+      "Lumuri seluruh permukaan dan bagian dalam rongga ayam dengan bumbu tumis, garam, dan sedikit gula merah. Diamkan minimal 30 menit.",
+      "Bungkus ayam dengan daun pisang lalu kukus selama 60 menit hingga empuk, atau masak dengan sedikit air (metode betutu kuah) api kecil tertutup selama 60-75 menit.",
+      "Panggang sebentar di oven atau teflon agar permukaannya sedikit kecokelatan dan beraroma asap.",
+      "Sajikan hangat bersama nasi putih, plecing kangkung, dan sambal matah."
+    ],
+    "tips": "Ciri khas bumbu betutu adalah teksturnya yang dicincang kasar (base genep), bukan diblender terlalu halus."
+  },
+  "ayam_bumbu_rujak": {
+    "index": 2,
+    "name": "Ayam Bumbu Rujak",
+    "region": "Jawa Timur",
+    "category": "Makanan Utama",
+    "prep_time": "20 menit",
+    "cook_time": "45 menit",
+    "servings": "4 porsi",
+    "difficulty": "Mudah",
+    "description": "Ayam bakar atau panggang berlumur bumbu merah gurih santan dengan perpaduan rasa pedas, manis gula merah, dan segar asam jawa.",
+    "ingredients": [
+      "1 ekor ayam, potong 8 bagian",
+      "400 ml santan sedang",
+      "8 butir bawang merah & 5 siung bawang putih",
+      "6 buah cabai merah besar & 4 cabai rawit",
+      "4 butir kemiri sangrai & 3 cm jahe",
+      "3 lembar daun jeruk, 2 lembar daun salam, 2 batang serai",
+      "2 sdm air asam jawa & 2 sdm gula merah sisir",
+      "Garam dan kaldu secukupnya"
+    ],
+    "steps": [
+      "Haluskan bawang merah, bawang putih, cabai merah, cabai rawit, kemiri, dan jahe.",
+      "Tumis bumbu halus bersama serai, daun salam, dan daun jeruk hingga harum dan matang.",
+      "Masukkan potongan ayam, aduk hingga berubah warna.",
+      "Tuang santan, gula merah, air asam jawa, dan garam. Masak dengan api sedang sambil sesekali diaduk hingga kuah menyusut kental dan berminyak.",
+      "Bakar ayam sebentar di atas teflon atau panggangan sambil dioles sisa bumbu kental hingga harum kecokelatan."
+    ],
+    "tips": "Jangan terlalu sering mengaduk saat santan mendidih agar santan tidak pecah, cukup siramkan kuah ke atas ayam."
+  },
+  "ayam_goreng": {
+    "index": 3,
+    "name": "Ayam Goreng Kuning (Lengkuas)",
+    "region": "Nusantara",
+    "category": "Makanan Utama",
+    "prep_time": "20 menit",
+    "cook_time": "40 menit",
+    "servings": "4 porsi",
+    "difficulty": "Mudah",
+    "description": "Ayam ungkep bumbu kuning rempah dengan serundeng lengkuas gurih yang digoreng hingga kulitnya renyah dan dagingnya tetap juicy.",
+    "ingredients": [
+      "1 ekor ayam, potong 8-10 bagian",
+      "150 gr lengkuas muda, parut kasar",
+      "6 siung bawang putih & 5 butir bawang merah",
+      "4 cm kunyit bakar, 3 butir kemiri sangrai, 1 sdm ketumbar sangrai",
+      "2 batang serai, 3 lembar daun salam, 3 lembar daun jeruk",
+      "500 ml air kelapa atau air biasa",
+      "Garam secukupnya & minyak untuk menggoreng"
+    ],
+    "steps": [
+      "Haluskan bawang putih, bawang merah, kunyit, kemiri, dan ketumbar.",
+      "Campurkan ayam dalam wajan bersama bumbu halus, parutan lengkuas, serai, daun salam, daun jeruk, garam, dan air kelapa.",
+      "Ungkep dengan api sedang tertutup hingga ayam empuk dan air menyusut habis.",
+      "Panaskan minyak cukup banyak, goreng ayam hingga kuning keemasan lalu tiriskan.",
+      "Goreng sisa remahan bumbu lengkuas hingga kering kecokelatan, taburkan di atas ayam goreng, sajikan dengan sambal terasi dan lalapan."
+    ],
+    "tips": "Menggunakan air kelapa saat mengungkep membuat rasa ayam goreng lebih gurih manis alami dan warnanya lebih cantik saat digoreng."
+  },
+  "bakso": {
+    "index": 4,
+    "name": "Bakso Sapi Kuah",
+    "region": "Nusantara (Jawa)",
+    "category": "Sup & Berkuah",
+    "prep_time": "30 menit",
+    "cook_time": "40 menit",
+    "servings": "4-5 porsi",
+    "difficulty": "Sedang",
+    "description": "Bola daging sapi kenyal gurih yang disajikan dalam kuah kaldu tulang sapi bening harum bawang goreng, lengkap dengan mi kuning, bihun, tahu, dan sambal.",
+    "ingredients": [
+      "500 gr daging sapi giling dingin (tanpa lemak berlebih)",
+      "100 gr tepung tapioka / sagu tani",
+      "150 gr es batu serut",
+      "1 butir putih telur",
+      "4 siung bawang putih goreng & 2 sdm bawang merah goreng",
+      "1 sdt baking powder, 1 sdt lada bubuk, 1.5 sdt garam",
+      "Kuah: 2 liter kaldu tulang sapi, 6 siung bawang putih tumis halus, 1 sdt lada, daun bawang, seledri",
+      "Pelengkap: mi kuning, bihun, sawi hijau, tahu putih, bawang goreng, kecap, sambal"
+    ],
+    "steps": [
+      "Giling daging sapi bersama es batu, bawang putih goreng, bawang merah goreng, garam, lada, baking powder, dan putih telur menggunakan food processor hingga sangat halus dan lengket.",
+      "Masukkan tepung tapioka sedikit demi sedikit, proses kembali hingga adonan kalis dan licin.",
+      "Didihkan air lalu matikan/kecilkan api (air hangat-panas, jangan bergolak). Bentuk bulat adonan dengan tangan dan sendok, masukkan ke dalam air.",
+      "Setelah semua tercetak, nyalakan api sedang dan masak hingga bakso mengapung dan matang.",
+      "Rebus kuah kaldu bersama bawang putih tumis, garam, dan lada. Sajikan bakso bersama mi, bihun, sawi, seledri, dan bawang goreng."
+    ],
+    "tips": "Pastikan daging tetap dingin dengan es batu selama digiling agar protein daging mengikat sempurna dan menghasilkan tekstur bakso yang kenyal membal."
+  },
+  "bebek_betutu": {
+    "index": 5,
+    "name": "Bebek Betutu",
+    "region": "Bali",
+    "category": "Makanan Utama",
+    "prep_time": "35 menit",
+    "cook_time": "120 menit",
+    "servings": "4-5 porsi",
+    "difficulty": "Sulit",
+    "description": "Bebek utuh khas Gianyar Bali yang dibumbui base genep kaya rempah, dibungkus daun pisang atau pelepah pinang, dan dimasak perlahan hingga daging lepas dari tulang.",
+    "ingredients": [
+      "1 ekor bebek utuh (± 1.3 kg), bersihkan dan lumuri jeruk nipis",
+      "12 butir bawang merah & 8 siung bawang putih",
+      "6 buah cabai merah & 10 cabai rawit merah",
+      "5 cm kunyit, 4 cm jahe, 4 cm lengkuas, 3 cm kencur",
+      "5 butir kemiri sangrai, 1 sdm ketumbar, 1 sdt terasi bakar, 1/2 sdt pala",
+      "4 batang serai, 5 lembar daun jeruk, 3 lembar daun salam",
+      "100 gr daun singkong rebus (untuk isian rongga bebek, opsional)",
+      "3 sdm minyak kelapa, garam, gula merah secukupnya, daun pisang"
+    ],
+    "steps": [
+      "Ulek/cincang kasar bumbu base genep, tumis dengan minyak kelapa bersama serai, daun salam, dan daun jeruk hingga matang harum.",
+      "Bagi bumbu: campur sebagian dengan daun singkong rebus untuk diisikan ke dalam rongga perut bebek, sisanya balurkan ke seluruh tubuh bebek.",
+      "Bungkus rapat bebek dengan beberapa lapis daun pisang dan aluminium foil agar uap tidak keluar.",
+      "Kukus selama 90-120 menit hingga daging bebek benar-benar empuk, lalu panggang sebentar di oven suhu 190°C selama 15 menit.",
+      "Sajikan hangat dengan sambal matah, kacang tanah goreng, dan nasi putih."
+    ],
+    "tips": "Lumuri bebek dengan air jeruk nipis dan garam lalu bilas bersih sebelum dibumbui untuk menghilangkan bau amis khas bebek."
+  },
+  "bika_ambon": {
+    "index": 6,
+    "name": "Bika Ambon",
+    "region": "Medan, Sumatera Utara",
+    "category": "Jajanan & Kue",
+    "prep_time": "120 menit (fermentasi)",
+    "cook_time": "45 menit",
+    "servings": "1 loyang (16 potong)",
+    "difficulty": "Sulit",
+    "description": "Kue basah berserat sarang lebah berwarna kuning keemasan yang legit, kenyal, dan beraroma wangi daun jeruk, serai, serta santan.",
+    "ingredients": [
+      "Biang: 100 ml air hangat, 1 sdm gula pasir, 1 sdm tepung terigu, 11 gr ragi instan",
+      "300 ml santan kental, rebus bersama 2 batang serai, 8 lembar daun jeruk, 2 lembar daun pandan, 1/2 sdt kunyit bubuk (dinginkan)",
+      "200 gr tepung sagu/tapioka & 50 gr tepung terigu",
+      "10 butir kuning telur + 2 butir telur utuh",
+      "225 gr gula pasir & 1/2 sdt garam",
+      "2 sdm margarin cair"
+    ],
+    "steps": [
+      "Campur bahan biang, diamkan 15 menit hingga berbuih.",
+      "Kocok kuning telur, telur utuh, gula pasir, dan garam hingga gula larut dan sedikit pucat (tidak perlu mengembang kaku).",
+      "Masukkan campuran tepung sagu dan terigu bergantian dengan santan rebusan rempah dan bahan biang sambil diaduk rata hingga licin, lalu masukkan margarin cair.",
+      "Tutup adonan dan diamkan selama 2 jam hingga muncul banyak gelembung udara.",
+      "Panaskan loyang bika ambon yang dioles minyak, tuang adonan. Panggang dengan oven pintu sedikit terbuka pada 25 menit pertama suhu 170°C agar serat terbentuk vertikal, lalu tutup dan lanjutkan 15-20 menit hingga matang."
+    ],
+    "tips": "Membuka sedikit pintu oven di awal pemanggangan membantu panas dari bawah mendorong gelembung naik sehingga terbentuk sarang lebah yang cantik."
+  },
+  "bubur_manado": {
+    "index": 7,
+    "name": "Bubur Manado (Tinutuan)",
+    "region": "Manado, Sulawesi Utara",
+    "category": "Makanan Utama",
+    "prep_time": "20 menit",
+    "cook_time": "40 menit",
+    "servings": "4 porsi",
+    "difficulty": "Mudah",
+    "description": "Bubur nasi sehat kaya sayuran khas Sulawesi Utara berwarna kuning cerah dari labu kuning, dipadukan jagung manis, kangkung, bayam, dan daun kemangi, disajikan bersama ikan asin dan sambal roa.",
+    "ingredients": [
+      "200 gr beras, cuci bersih",
+      "300 gr labu kuning, potong dadu",
+      "100 gr ubi kuning/singkong, potong dadu kecil",
+      "1 buah jagung manis, pipil",
+      "1 ikat kangkung, 1 ikat bayam, 1 ikat daun kemangi",
+      "2 batang serai (memarkan), 1 lembar daun kunyit (opsional), 2 batang daun bawang",
+      "1.5 - 2 liter air, garam dan kaldu secukupnya",
+      "Pelengkap: ikan asin jambal/teri goreng, tahu goreng, sambal roa/terasi"
+    ],
+    "steps": [
+      "Rebus beras bersama air, serai, daun kunyit, ubi, dan labu kuning sambil sesekali diaduk hingga beras menjadi bubur dan labu hancur memberi warna kuning.",
+      "Masukkan jagung manis pipil, masak 10 menit hingga jagung empuk.",
+      "Tambahkan garam dan kaldu secukupnya.",
+      "Menjelang diangkat, masukkan bayam, kangkung, dan daun bawang, aduk sebentar hingga layu lalu matikan api dan masukkan daun kemangi.",
+      "Sajikan hangat dengan ikan asin goreng garing dan sambal pedas."
+    ],
+    "tips": "Labu kuning tidak hanya memberi warna kuning alami yang menggugah selera, tapi juga membuat tekstur bubur lebih lembut dan gurih manis."
+  },
+  "gado_gado": {
+    "index": 8,
+    "name": "Gado-Gado",
+    "region": "Jakarta / Jawa",
+    "category": "Salad & Segar",
+    "prep_time": "25 menit",
+    "cook_time": "20 menit",
+    "servings": "4 porsi",
+    "difficulty": "Mudah",
+    "description": "Salad sayuran rebus khas Indonesia dengan tahu, tempe, telur rebus, dan lontong yang disiram saus kacang kental gurih serta dilengkapi kerupuk dan emping.",
+    "ingredients": [
+      "150 gr kacang panjang, potong & rebus",
+      "150 gr taoge & 150 gr kol/kangkung, rebus sebentar",
+      "2 buah kentang rebus & 2 butir telur rebus, potong",
+      "200 gr tahu & 200 gr tempe goreng, potong dadu",
+      "Lontong, timun segar, kerupuk udang, emping melinjo, bawang goreng",
+      "Saus kacang: 250 gr kacang tanah goreng, 4 siung bawang putih goreng, 4 cabai merah, 2 sdm gula merah, 2 sdm air asam jawa, 200 ml santan/air hangat, 2 lembar daun jeruk, garam"
+    ],
+    "steps": [
+      "Haluskan kacang tanah goreng bersama bawang putih goreng, cabai, gula merah, dan garam.",
+      "Masak bumbu kacang bersama santan/air hangat, daun jeruk, dan air asam jawa di api kecil sambil diaduk hingga mengental dan berminyak.",
+      "Tata potongan lontong, sayuran rebus, kentang, timun, tahu, tempe, dan telur rebus di piring.",
+      "Siram saus kacang secara merata atau aduk langsung di cobek.",
+      "Taburi bawang goreng dan sajikan bersama emping dan kerupuk."
+    ],
+    "tips": "Tambahkan sedikit santan encer saat memasak saus kacang agar teksturnya lebih creamy dan tidak cepat kering."
+  },
+  "gudeg": {
+    "index": 9,
+    "name": "Gudeg Jogja",
+    "region": "Yogyakarta",
+    "category": "Makanan Utama",
+    "prep_time": "30 menit",
+    "cook_time": "180 menit",
+    "servings": "5-6 porsi",
+    "difficulty": "Sulit",
+    "description": "Olahan nangka muda khas Yogyakarta yang dimasak perlahan bersama santan, gula aren, dan daun jati hingga berwarna cokelat kemerahan dengan rasa manis gurih yang khas.",
+    "ingredients": [
+      "1 kg nangka muda (gori), potong dadu besar, rebus sebentar lalu tiriskan",
+      "6 butir telur rebus kupas",
+      "1 liter santan encer & 500 ml santan kental",
+      "150 gr gula merah aren (warna gelap)",
+      "3 lembar daun jati (untuk warna merah kecokelatan) atau 2 kantong teh hitam",
+      "10 butir bawang merah, 6 siung bawang putih, 6 butir kemiri, 1 sdm ketumbar",
+      "4 cm lengkuas, 4 lembar daun salam, garam secukupnya"
+    ],
+    "steps": [
+      "Haluskan bawang merah, bawang putih, kemiri, dan ketumbar.",
+      "Alasi dasar panci dengan daun jati dan daun salam, lalu tata nangka muda, telur rebus, lengkuas, gula merah, bumbu halus, dan santan encer.",
+      "Masak dengan api sangat kecil dalam panci tertutup selama 2-3 jam hingga nangka empuk dan bumbu meresap.",
+      "Tuang santan kental, masak lagi perlahan tanpa banyak diaduk sampai kuah asat/nyemek dan berwarna cokelat kemerahan.",
+      "Sajikan hangat bersama nasi putih, sambal goreng krecek, ayam opor, dan areh santan."
+    ],
+    "tips": "Semakin lama dimasak dengan api kecil (atau dihangatkan kembali keesokan harinya), rasa gudeg akan semakin legit dan sedap."
+  },
+  "gulai_ikan_mas": {
+    "index": 10,
+    "name": "Gulai Ikan Mas",
+    "region": "Sumatera Barat (Minang)",
+    "category": "Makanan Utama",
+    "prep_time": "20 menit",
+    "cook_time": "35 menit",
+    "servings": "4 porsi",
+    "difficulty": "Sedang",
+    "description": "Ikan mas segar yang dimasak dalam kuah santan kuning kemerahan kaya rempah Minang beraroma daun kunyit, ruku-ruku, dan asam kandis yang segar tanpa bau amis.",
+    "ingredients": [
+      "2 ekor ikan mas (± 800 gr), bersihkan dan lumuri jeruk nipis",
+      "700 ml santan dari 1 butir kelapa",
+      "8 butir bawang merah & 4 siung bawang putih",
+      "6 buah cabai merah keriting & 4 cabai rawit",
+      "4 cm kunyit, 3 cm jahe, 3 cm lengkuas (geprek)",
+      "2 butir asam kandis, 1 lembar daun kunyit, 1 batang serai, 3 lembar daun jeruk",
+      "1 ikat daun kemangi / ruku-ruku, 10 buah kacang panjang (opsional), garam secukupnya"
+    ],
+    "steps": [
+      "Haluskan bawang merah, bawang putih, cabai merah, kunyit, dan jahe.",
+      "Masak santan bersama bumbu halus, serai, lengkuas, daun kunyit, daun jeruk, dan asam kandis sambil terus diaduk perlahan agar santan tidak pecah hingga mendidih dan tanak.",
+      "Masukkan ikan mas dan potongan kacang panjang, masak dengan api kecil-sedang tanpa sering dibalik agar ikan tidak hancur.",
+      "Setelah ikan matang dan kuah sedikit berminyak, tambahkan garam secukupnya dan masukkan daun kemangi/ruku-ruku.",
+      "Angkat dan sajikan selagi hangat dengan nasi putih."
+    ],
+    "tips": "Siram-siramkan kuah santan ke bagian atas ikan daripada membolak-balikkan ikan supaya daging ikan mas tetap utuh dan cantik."
+  },
+  "keladi": {
+    "index": 11,
+    "name": "Olahan Keladi (Talas Tumis / Kuah Kuning)",
+    "region": "Papua & Maluku / Indonesia Timur",
+    "category": "Makanan Utama",
+    "prep_time": "20 menit",
+    "cook_time": "30 menit",
+    "servings": "4 porsi",
+    "difficulty": "Mudah",
+    "description": "Hidangan umbi keladi (talas) khas Indonesia Timur yang direbus atau dimasak dengan bumbu kuning santan/tumis rempah lembut yang mengenyangkan dan gurih.",
+    "ingredients": [
+      "600 gr umbi keladi/talas, kupas bersih, potong kotak, rendam air garam",
+      "400 ml santan encer atau kaldu",
+      "5 butir bawang merah & 3 siung bawang putih",
+      "3 cm kunyit, 2 cm jahe, 2 buah cabai merah",
+      "1 batang serai & 2 lembar daun salam",
+      "100 gr daun melinjo atau kangkung (opsional)",
+      "Garam, lada, dan minyak goreng secukupnya"
+    ],
+    "steps": [
+      "Cuci bersih potongan keladi yang telah direndam air garam untuk menghilangkan getah, lalu tiriskan.",
+      "Haluskan bawang merah, bawang putih, kunyit, jahe, dan cabai.",
+      "Tumis bumbu halus bersama serai dan daun salam hingga harum.",
+      "Masukkan potongan keladi, aduk rata, lalu tuang santan atau kaldu. Masak hingga keladi empuk dan kuah sedikit mengental.",
+      "Tambahkan garam, lada, serta sayuran pelengkap jika suka, masak sebentar lalu sajikan hangat bersama ikan bakar atau sambal colo-colo."
+    ],
+    "tips": "Merendam keladi dengan air garam selama 15 menit lalu membilasnya efektif menghilangkan getah penyebab rasa gatal."
+  },
+  "kerak_telor": {
+    "index": 12,
+    "name": "Kerak Telor",
+    "region": "DKI Jakarta (Betawi)",
+    "category": "Jajanan & Kue",
+    "prep_time": "15 menit (+ rendam ketan)",
+    "cook_time": "15 menit",
+    "servings": "2 porsi",
+    "difficulty": "Sedang",
+    "description": "Jajanan legendaris Betawi berbahan beras ketan putih, telur bebek, dan ebi yang dimasak di wajan cekung hingga kering berkerak, lalu ditaburi serundeng kelapa gurih dan bawang goreng.",
+    "ingredients": [
+      "100 gr beras ketan putih, rendam minimal 2 jam lalu tiriskan",
+      "2 butir telur bebek (atau telur ayam)",
+      "2 sdm ebi sangrai, haluskan",
+      "2 sdm kelapa parut sangrai (serundeng)",
+      "2 sdm bawang merah goreng",
+      "Bumbu halus: 3 siung bawang merah, 2 siung bawang putih, 2 buah cabai merah, 1 cm kencur, 1/2 sdt merica, garam secukupnya"
+    ],
+    "steps": [
+      "Panaskan wajan cekung anti lengket, masukkan setengah bagian beras ketan beserta sedikit air rendamannya (sekitar 3 sdm), tutup wajan dan masak hingga ketan setengah matang.",
+      "Kocok lepas 1 butir telur bebek bersama setengah bagian bumbu halus, 1 sdm ebi, 1 sdm serundeng, dan bawang goreng.",
+      "Tuangkan adonan telur di atas ketan, ratakan dan aduk pelan di permukaan lalu tutup kembali hingga matang.",
+      "Balik wajan (atau balik kerak telor dengan hati-hati di teflon) agar bagian atas juga terpanggang harum dan agak kecokelatan.",
+      "Sajikan di piring dengan taburan tambahan serundeng kelapa dan bawang goreng."
+    ],
+    "tips": "Telur bebek menghasilkan rasa yang lebih gurih dan tekstur kerak yang lebih kokoh dibanding telur ayam."
+  },
+  "klappertart": {
+    "index": 13,
+    "name": "Klappertart",
+    "region": "Manado, Sulawesi Utara",
+    "category": "Jajanan & Kue",
+    "prep_time": "25 menit",
+    "cook_time": "35 menit",
+    "servings": "6 cup",
+    "difficulty": "Sedang",
+    "description": "Dessert klasik khas Manado dengan tekstur custard lembut beraroma rhum/vanila dan kayu manis, penuh isian daging kelapa muda, kismis, kacang kenari, dan topping meringue panggang.",
+    "ingredients": [
+      "500 ml susu cair UHT & 200 ml air kelapa muda",
+      "200 gr daging kelapa muda, kerok lebar",
+      "50 gr tepung maizena & 50 gr tepung terigu protein sedang",
+      "120 gr gula pasir & 75 gr mentega/margarin",
+      "4 butir kuning telur (untuk adonan custard)",
+      "Topping meringue: 4 butir putih telur + 60 gr gula halus",
+      "Isian & taburan: 50 gr kismis, 50 gr kenari/almond sangrai, 1 sdt vanila, 1/2 sdt kayu manis bubuk"
+    ],
+    "steps": [
+      "Larutkan maizena dan terigu dengan sebagian susu cair dingin. Kocok kuning telur sebentar.",
+      "Panaskan sisa susu, air kelapa, dan gula pasir hingga hampir mendidih. Masukkan larutan tepung sambil diaduk cepat hingga mengental meletup-letup.",
+      "Kecilkan api, ambil 2 sendok adonan panas ke kuning telur, aduk rata (tempering), lalu tuang kembali ke panci. Masukkan mentega, vanila, daging kelapa muda, dan sebagian kismis. Aduk rata lalu matikan api.",
+      "Tuang adonan ke dalam cup aluminium foil hingga 3/4 penuh.",
+      "Kocok putih telur dan gula halus hingga kaku (stiff peak), semprotkan di atas custard, taburi kismis, kenari, dan bubuk kayu manis. Panggang suhu 160°C selama 15-20 menit hingga meringue kecokelatan. Sajikan dingin lebih nikmat."
+    ],
+    "tips": "Klappertart paling nikmat dinikmati setelah didinginkan di kulkas selama 3-4 jam agar custard-nya set sempurna."
+  },
+  "kolak": {
+    "index": 14,
+    "name": "Kolak Pisang Ubi",
+    "region": "Nusantara",
+    "category": "Jajanan & Kue",
+    "prep_time": "15 menit",
+    "cook_time": "25 menit",
+    "servings": "4-5 porsi",
+    "difficulty": "Mudah",
+    "description": "Hidangan manis hangat berkuah santan dan gula aren dengan isian pisang kepok, ubi jalar, dan kolang-kaling yang harum daun pandan.",
+    "ingredients": [
+      "5 buah pisang kepok / pisang raja matang, potong serong",
+      "250 gr ubi jalar kuning/ungu, potong dadu",
+      "150 gr kolang-kaling rebus (opsional)",
+      "700 ml santan sedang",
+      "150 gr gula merah / gula aren, sisir",
+      "2 sdm gula pasir, 1/2 sdt garam, 2 lembar daun pandan (ikat simpul)"
+    ],
+    "steps": [
+      "Rebus ubi jalar bersama 300 ml air, gula merah, gula pasir, garam, dan daun pandan hingga gula larut dan ubi setengah empuk.",
+      "Masukkan potongan pisang kepok dan kolang-kaling, masak 5-7 menit hingga pisang mulai empuk.",
+      "Tuangkan santan, aduk perlahan terus-menerus dengan api kecil-sedang agar santan tidak pecah hingga mendidih.",
+      "Koreksi rasa manis gurihnya, angkat dan sajikan hangat atau dingin dengan es batu."
+    ],
+    "tips": "Pilih pisang kepok kuning yang sudah matang tetapi masih padat agar tidak mudah hancur saat direbus dalam kuah santan."
+  },
+  "kue_lumpur": {
+    "index": 15,
+    "name": "Kue Lumpur Kentang",
+    "region": "Jawa / Nusantara",
+    "category": "Jajanan & Kue",
+    "prep_time": "20 menit",
+    "cook_time": "25 menit",
+    "servings": "16 buah",
+    "difficulty": "Mudah",
+    "description": "Kue basah tradisional bertekstur sangat lembut dan lumer di mulut berbahan kentang kukus, santan, dan telur, diberi topping kismis atau kelapa muda.",
+    "ingredients": [
+      "250 gr kentang kukus, haluskan selagi panas",
+      "125 gr tepung terigu protein sedang",
+      "125 gr gula pasir & 1/4 sdt garam",
+      "2 butir telur utuh + 1 kuning telur",
+      "250 ml santan sedang (rebus dengan 1 lembar daun pandan, dinginkan)",
+      "50 gr margarin cair & 1/2 sdt vanili",
+      "Topping: kismis atau irisan nangka secukupnya"
+    ],
+    "steps": [
+      "Kocok telur, gula pasir, garam, dan vanili dengan whisk/mixer kecepatan rendah hingga gula larut.",
+      "Masukkan kentang halus sedikit demi sedikit sambil diaduk rata hingga tidak bergerindil.",
+      "Tambahkan tepung terigu bergantian dengan santan hingga adonan licin, terakhir tuang margarin cair dan aduk rata.",
+      "Panaskan cetakan kue lumpur beroles margarin tipis dengan api sangat kecil. Tuang adonan 3/4 tinggi cetakan.",
+      "Tutup cetakan, masak hingga setengah matang lalu beri kismis di tengahnya. Tutup lagi dan masak hingga permukaan matang tidak lengket."
+    ],
+    "tips": "Gunakan api paling kecil saat memanggang di cetakan agar bagian bawah kue lumpur matang merata tanpa gosong."
+  },
+  "laksa_bogor": {
+    "index": 16,
+    "name": "Laksa Bogor",
+    "region": "Bogor, Jawa Barat",
+    "category": "Sup & Berkuah",
+    "prep_time": "25 menit",
+    "cook_time": "35 menit",
+    "servings": "4 porsi",
+    "difficulty": "Sedang",
+    "description": "Hidangan kuah santan kuning khas Bogor yang unik karena memakai oncom merah tumbuk dan daun kemangi, disajikan bersama ketupat, bihun, taoge, suwiran ayam, dan telur rebus.",
+    "ingredients": [
+      "150 gr oncom merah bakar, haluskan kasar",
+      "700 ml santan sedang & 500 ml kaldu ayam",
+      "Bumbu halus: 8 bawang merah, 4 bawang putih, 4 kemiri sangrai, 4 cm kunyit bakar, 2 cm lengkuas, 1 sdt ketumbar, 3 cabai merah",
+      "2 batang serai, 3 lembar daun salam, 3 lembar daun jeruk",
+      "Pelengkap: ketupat/lontong, bihun seduh, taoge pendek, daun kemangi, ayam suwir, tahu kuning goreng, telur rebus, sambal cuka"
+    ],
+    "steps": [
+      "Tumis bumbu halus bersama serai, daun salam, dan daun jeruk hingga harum dan matang.",
+      "Masukkan oncom halus, aduk rata sebentar hingga aromanya keluar.",
+      "Tuang kaldu ayam dan santan, masak dengan api sedang sambil sesekali diaduk hingga mendidih dan kuah sedikit mengental. Bumbui garam dan sedikit gula.",
+      "Tata ketupat, bihun, taoge, tahu goreng, ayam suwir, dan telur rebus di mangkuk.",
+      "Siram dengan kuah laksa hangat beserta oncomnya, taburi banyak daun kemangi segar dan bawang goreng."
+    ],
+    "tips": "Oncom dibakar terlebih dahulu sebelum dihaluskan supaya aroma langu hilang dan rasa gurih smoky-nya keluar."
+  },
+  "lumpia_semarang": {
+    "index": 17,
+    "name": "Lumpia Semarang",
+    "region": "Semarang, Jawa Tengah",
+    "category": "Jajanan & Kue",
+    "prep_time": "30 menit",
+    "cook_time": "30 menit",
+    "servings": "12 buah",
+    "difficulty": "Sedang",
+    "description": "Kulit lumpia tipis renyah berisi tumisan rebung manis gurih, telur orak-arik, udang, dan ayam, disajikan bersama saus kental manis bawang putih, daun bawang muda, dan cabai rawit.",
+    "ingredients": [
+      "12 lembar kulit lumpia siap pakai",
+      "300 gr rebung muda rebus, iris korek api tipis",
+      "150 gr udang kupas cincang & 150 gr dada ayam cincang",
+      "2 butir telur, buat orak-arik",
+      "4 siung bawang putih & 3 butir bawang merah, haluskan",
+      "2 sdm kecap manis, 1 sdm saus tiram, 1/2 sdt lada, garam, gula",
+      "Saus kental: 200 ml air, 2 siung bawang putih halus, 2 sdm gula merah, 1 sdm maizena larutkan air",
+      "Pelengkap: daun bawang (lokio), acar timun, cabai rawit hijau"
+    ],
+    "steps": [
+      "Tumis bawang putih dan bawang merah hingga harum, masukkan ayam dan udang cincang hingga berubah warna.",
+      "Masukkan rebung dan telur orak-arik, bumbui kecap manis, saus tiram, lada, garam, dan gula. Masak hingga kering dan meresap, lalu dinginkan.",
+      "Ambil selembar kulit lumpia, isi dengan 1.5 sdm adonan rebung, lipat dan gulung rapat, rekatkan ujungnya dengan larutan terigu-air.",
+      "Goreng dalam minyak panas api sedang hingga cokelat keemasan dan renyah (atau sajikan basah).",
+      "Untuk saus: rebus air, bawang putih, gula merah, dan sejumput garam, kentalkan dengan larutan maizena. Sajikan lumpia bersama saus, daun bawang, dan cabai rawit."
+    ],
+    "tips": "Pastikan isian rebung ditumis sampai benar-benar kering dan dingin sebelum dibungkus agar kulit lumpia tetap renyah dan tidak mudah sobek."
+  },
+  "mie_aceh": {
+    "index": 18,
+    "name": "Mie Aceh",
+    "region": "Aceh",
+    "category": "Makanan Utama",
+    "prep_time": "25 menit",
+    "cook_time": "20 menit",
+    "servings": "3 porsi",
+    "difficulty": "Sedang",
+    "description": "Mi kuning tebal kenyal khas Aceh yang dimasak tumis/nyemek dengan bumbu kari rempah kaya kapulaga, jintan, dan cabai, berpadu daging sapi atau seafood, emping, dan acar bawang merah.",
+    "ingredients": [
+      "350 gr mi kuning basah ukuran tebal (mi lidi/Hokkien)",
+      "150 gr daging sapi iris tipis atau udang/cumi",
+      "100 gr kol iris, 50 gr taoge, 1 buah tomat potong, 2 batang daun bawang",
+      "Bumbu halus: 6 bawang merah, 4 bawang putih, 5 cabai merah kering/keriting, 3 butir kemiri, 2 cm kunyit, 1/2 sdt jintan, 1/2 sdt ketumbar, 2 butir kapulaga",
+      "1 sdm bubuk kari, 2 sdm kecap manis, 1 sdm kecap asin, 250 ml kaldu sapi",
+      "Pelengkap: acar bawang merah cabai rawit, irisan timun, emping melinjo, jeruk nipis"
+    ],
+    "steps": [
+      "Tumis bumbu halus bersama bubuk kari hingga harum dan berminyak.",
+      "Masukkan daging sapi atau udang, aduk hingga berubah warna.",
+      "Tuangkan kaldu, kecap manis, kecap asin, garam, dan tomat, biarkan mendidih sebentar.",
+      "Masukkan mi kuning basah, kol, taoge, dan daun bawang. Masak dengan api besar sambil diaduk hingga kuah menyusut nyemek atau agak berkuah sesuai selera.",
+      "Sajikan panas dengan emping, irisan timun, jeruk nipis, dan acar bawang merah."
+    ],
+    "tips": "Kunci cita rasa autentik Mie Aceh ada pada rempah kapulaga, jintan, dan bubuk kari serta acar bawang merah sebagai penetral rasa."
+  },
+  "nagasari": {
+    "index": 19,
+    "name": "Nagasari",
+    "region": "Jawa / Nusantara",
+    "category": "Jajanan & Kue",
+    "prep_time": "20 menit",
+    "cook_time": "30 menit",
+    "servings": "12 bungkus",
+    "difficulty": "Mudah",
+    "description": "Kue tradisional berbalut daun pisang yang lembut kenyal berbahan tepung beras dan santan dengan isian potongan pisang raja atau kepok manis di tengahnya.",
+    "ingredients": [
+      "200 gr tepung beras",
+      "50 gr tepung tapioka / sagu",
+      "800 ml santan sedang",
+      "120 gr gula pasir & 1/2 sdt garam",
+      "2 lembar daun pandan (simpulkan)",
+      "4 buah pisang raja atau pisang kepok matang, potong serong",
+      "Daun pisang secukupnya (layukan di atas api agar lentur)"
+    ],
+    "steps": [
+      "Campurkan tepung beras, tepung tapioka, gula pasir, garam, dan sebagian santan dalam panci, aduk hingga licin tidak bergerindil.",
+      "Masukkan sisa santan dan daun pandan, masak dengan api kecil sambil terus diaduk hingga mengental kalis dan meletup-letup, lalu angkat.",
+      "Ambil selembar daun pisang, letakkan 1.5 sdm adonan tepung, taruh potongan pisang di tengah, lalu tutup lagi dengan sedikit adonan.",
+      "Lipat daun pisang rapi seperti membungkus pepes/nagasari.",
+      "Kukus selama 25-30 menit hingga matang dan aromanya harum. Dinginkan agar teksturnya lebih set saat disajikan."
+    ],
+    "tips": "Penambahan sedikit tepung tapioka membuat kue nagasari tidak mudah pecah dan terasa lebih kenyal lembut."
+  },
+  "nasi_goreng": {
+    "index": 20,
+    "name": "Nasi Goreng Spesial",
+    "region": "Nusantara",
+    "category": "Makanan Utama",
+    "prep_time": "10 menit",
+    "cook_time": "10 menit",
+    "servings": "2 porsi",
+    "difficulty": "Mudah",
+    "description": "Nasi goreng klasik Indonesia beraroma smoky dengan kecap manis, terasi, telur orak-arik, dan suwiran ayam, disajikan lengkap bersama telur ceplok, kerupuk, dan acar.",
+    "ingredients": [
+      "2 piring nasi putih dingin (nasi pera/sisa semalam lebih baik)",
+      "2 butir telur (1 untuk orak-arik, 1 untuk telur ceplok)",
+      "100 gr daging ayam suwir atau bakso iris",
+      "Bumbu halus: 4 butir bawang merah, 3 siung bawang putih, 3 cabai merah, 1/2 sdt terasi bakar",
+      "2 sdm kecap manis, 1 sdm saus tiram/kecap asin, 1/2 sdt lada, garam",
+      "1 batang daun bawang iris, irisan timun, tomat, acar, kerupuk"
+    ],
+    "steps": [
+      "Panaskan sedikit minyak di wajan dengan api besar, buat telur orak-arik lalu sisihkan di pinggir wajan.",
+      "Tumis bumbu halus hingga harum matang, masukkan ayam/bakso dan aduk rata.",
+      "Masukkan nasi putih dingin, besarkan api, aduk cepat hingga nasi terurai dan tidak menggumpal.",
+      "Tambahkan kecap manis, saus tiram, garam, dan lada. Masak terus hingga nasi kering, beraroma smoky, dan bumbu tercampur rata, lalu masukkan daun bawang.",
+      "Sajikan hangat dengan telur ceplok/dadar, acar timun, bawang goreng, dan kerupuk."
+    ],
+    "tips": "Gunakan nasi yang dingin dan kering (tidak lembek) serta wajan yang sangat panas agar nasi goreng bertekstur pulen terpisah."
+  },
+  "nasi_padang": {
+    "index": 21,
+    "name": "Nasi Padang (Komplit)",
+    "region": "Sumatera Barat (Minang)",
+    "category": "Makanan Utama",
+    "prep_time": "30 menit",
+    "cook_time": "45 menit",
+    "servings": "4 porsi",
+    "difficulty": "Sedang",
+    "description": "Sajian ikonik Minangkabau berupa nasi putih hangat dengan lauk lengkap seperti rendang/ayam pop/gulai tunjang, sayur nangka (gulai cubadak), daun singkong rebus, kuah gulai, dan sambal lado hijau.",
+    "ingredients": [
+      "Nasi putih hangat secukupnya",
+      "Lauk utama: 4 potong rendang daging sapi atau ayam gulai/ayam bakar Padang",
+      "Gulai nangka (cubadak): 300 gr nangka muda, 500 ml santan, bumbu gulai Minang, daun kunyit",
+      "Sambal lado ijo: 150 gr cabai hijau besar, 5 rawit hijau, 6 bawang merah, 2 tomat hijau (kukus lalu ulek kasar & tumis)",
+      "1 ikat daun singkong, rebus dengan sejumput garam/baking soda agar tetap hijau",
+      "Pelengkap: irisan timun, kerupuk jangek/kulit, kuah gulai siram"
+    ],
+    "steps": [
+      "Siapkan lauk utama pilihan (rendang sapi atau gulai ayam) dan gulai nangka muda santan hingga kuahnya kental gurih.",
+      "Rebus daun singkong dalam air mendidih dengan sedikit garam selama 5 menit, tiriskan dan peras airnya.",
+      "Kukus cabai hijau, rawit hijau, bawang merah, dan tomat hijau selama 7 menit, ulek kasar lalu tumis dengan minyak panas dan garam hingga sedap.",
+      "Tata nasi putih hangat di piring, lengkapi dengan daun singkong, gulai nangka, lauk utama (rendang/ayam), dan sambal ijo.",
+      "Siram sebagian nasi dengan kuah gulai kental dan sajikan bersama kerupuk kulit."
+    ],
+    "tips": "Mengukus bahan sambal lado ijo sebelum diulek membuat warnanya tetap hijau segar dan rasanya tidak langu."
+  },
+  "papeda": {
+    "index": 22,
+    "name": "Papeda & Ikan Kuah Kuning",
+    "region": "Papua & Maluku",
+    "category": "Makanan Utama",
+    "prep_time": "20 menit",
+    "cook_time": "30 menit",
+    "servings": "4 porsi",
+    "difficulty": "Mudah",
+    "description": "Bubur sagu bening bertekstur kenyal lengket khas Papua dan Maluku yang disantap dengan cara digulung menggunakan sumpit, dipadukan ikan tongkol/kakap kuah kuning segar beraroma kemangi.",
+    "ingredients": [
+      "Papeda: 250 gr tepung sagu asli, 1 liter air (250 ml untuk melarutkan, 750 ml didihkan), 1/2 sdt garam",
+      "Ikan Kuah Kuning: 600 gr ikan tongkol/kakap/mubara potong, lumuri jeruk nipis",
+      "Bumbu halus kuah: 6 bawang merah, 3 bawang putih, 4 cm kunyit bakar, 3 cm jahe, 3 kemiri sangrai",
+      "2 batang serai, 3 lembar daun jeruk, 2 lembar daun salam, 1 ikat kemangi",
+      "1 buah tomat potong, 5 cabai rawit utuh, 700 ml air, garam dan air jeruk nipis"
+    ],
+    "steps": [
+      "Kuah Kuning: Tumis bumbu halus bersama serai, daun salam, dan daun jeruk hingga harum. Tuang air dan masak hingga mendidih.",
+      "Masukkan potongan ikan, tomat, cabai rawit utuh, dan garam. Masak hingga ikan matang, lalu tambahkan kemangi dan perasan jeruk nipis. Sisihkan.",
+      "Papeda: Larutkan tepung sagu dengan 250 ml air dingin dan garam dalam wadah tahan panas hingga tidak ada gumpalan.",
+      "Didihkan 750 ml air hingga benar-benar bergolak, lalu tuang air mendidih perlahan ke larutan sagu sambil terus diaduk cepat hingga mengental bening seperti lem.",
+      "Gulung papeda memakai dua garpu/sumpit ke dalam mangkuk, lalu siram dengan ikan kuah kuning hangat."
+    ],
+    "tips": "Air untuk menyiram larutan sagu harus benar-benar mendidih 100°C agar sagu matang sempurna dan berubah bening merata."
+  },
+  "pempek": {
+    "index": 23,
+    "name": "Pempek Palembang & Cuko",
+    "region": "Palembang, Sumatera Selatan",
+    "category": "Jajanan & Kue",
+    "prep_time": "35 menit",
+    "cook_time": "30 menit",
+    "servings": "4-5 porsi",
+    "difficulty": "Sedang",
+    "description": "Olahan ikan tenggiri dan sagu kenyal gurih khas Palembang (lenjer & kapal selam isi telur), digoreng renyah di luar lalu disiram kuah cuko asam manis pedas berwarna cokelat pekat.",
+    "ingredients": [
+      "500 gr daging ikan tenggiri giling dingin",
+      "350 gr tepung sagu tani (atau tapioka)",
+      "250 ml air es, 1 sdm garam, 1 sdt gula pasir, 3 siung bawang putih halus",
+      "Isian kapal selam: 4 butir telur kocok lepas",
+      "Kuah Cuko: 250 gr gula merah batok/aren gelap, 500 ml air, 50 gr asam jawa, 6 siung bawang putih, 10 cabai rawit hijau, 1 sdm ebi sangrai, 1 sdt garam",
+      "Pelengkap: irisan timun dadu, mi kuning, ebi bubuk"
+    ],
+    "steps": [
+      "Cuko: Rebus gula merah, asam jawa, dan air hingga larut lalu saring. Masukkan bawang putih, cabai rawit, ebi halus, dan garam, rebus hingga sedikit mengental dan harum. Dinginkan.",
+      "Adonan Pempek: Aduk ikan tenggiri giling dengan air es sedikit demi sedikit hingga mengental, masukkan bawang putih, garam, dan gula.",
+      "Tambahkan tepung sagu tani secara bertahap, aduk perlahan cukup sampai tercampur rata (jangan diuleni keras agar tidak alot).",
+      "Bentuk lenjer atau mangkuk isi kocokan telur (kapal selam) lalu rebus di air mendidih hingga mengapung (± 15-20 menit), tiriskan.",
+      "Goreng pempek hingga kuning kecokelatan, potong-potong dan sajikan bersama timun, mi kuning, dan siraman kuah cuko."
+    ],
+    "tips": "Jangan menguleni adonan terlalu lama setelah sagu masuk; cukup aduk lipat ringan supaya tekstur pempek tetap lembut dan tidak keras."
+  },
+  "rawon": {
+    "index": 24,
+    "name": "Rawon Daging Sapi",
+    "region": "Jawa Timur",
+    "category": "Sup & Berkuah",
+    "prep_time": "25 menit",
+    "cook_time": "90 menit",
+    "servings": "5 porsi",
+    "difficulty": "Sedang",
+    "description": "Sup daging sapi khas Jawa Timur berkuah hitam pekat gurih dari buah kluwek, disajikan hangat bersama taoge pendek, telur asin, sambal terasi, dan kerupuk udang.",
+    "ingredients": [
+      "500 gr daging sapi (sandung lamur/sengkel), potong dadu",
+      "4 buah kluwek tua, ambil isinya lalu rendam air panas",
+      "8 butir bawang merah, 5 siung bawang putih, 4 butir kemiri sangrai, 3 cm kunyit, 2 cm jahe, 1 sdt ketumbar",
+      "2 batang serai, 4 lembar daun jeruk, 2 lembar daun salam, 3 cm lengkuas",
+      "2 liter air, 2 batang daun bawang iris, garam, gula merah secukupnya",
+      "Pelengkap: taoge pendek mentah, telur asin, sambal terasi, kerupuk udang, jeruk nipis"
+    ],
+    "steps": [
+      "Rebus daging sapi dalam 2 liter air hingga empuk (atau presto 25 menit), simpan air kaldunya.",
+      "Haluskan isi kluwek bersama bawang merah, bawang putih, kemiri, kunyit, jahe, dan ketumbar.",
+      "Tumis bumbu halus bersama serai, lengkuas, daun salam, dan daun jeruk hingga benar-benar matang dan harum.",
+      "Masukkan tumisan bumbu ke dalam panci kaldu dan daging, bumbui garam dan sedikit gula. Masak dengan api kecil hingga kuah meresap dan berminyak.",
+      "Masukkan irisan daun bawang, sajikan panas dengan taburan taoge pendek, telur asin belah dua, sambal terasi, dan kerupuk udang."
+    ],
+    "tips": "Cicipi sedikit isi kluwek sebelum dimasak; pastikan tidak pahit agar kuah rawon gurih sedap sempurna."
+  },
+  "rendang": {
+    "index": 25,
+    "name": "Rendang Daging Sapi",
+    "region": "Sumatera Barat (Minang)",
+    "category": "Makanan Utama",
+    "prep_time": "30 menit",
+    "cook_time": "180-240 menit",
+    "servings": "6 porsi",
+    "difficulty": "Sulit",
+    "description": "Masakan daging sapi khas Minangkabau yang dimasak perlahan dalam santan kelapa dan rempah lengkap hingga kuah mengering menjadi dedak hitam kecokelatan yang sangat gurih dan tahan lama.",
+    "ingredients": [
+      "1 kg daging sapi (bagian paha/has dalam), potong kotak besar",
+      "1.5 liter santan kental + 500 ml santan encer dari 2-3 butir kelapa tua",
+      "12 butir bawang merah, 8 siung bawang putih, 100 gr cabai merah keriting",
+      "4 cm jahe, 4 cm lengkuas, 3 cm kunyit, 1 sdm ketumbar, 1/2 sdt jintan, 1/4 buah pala",
+      "2 lembar daun kunyit, 3 batang serai, 5 lembar daun jeruk, 3 lembar daun salam",
+      "2 butir asam kandis, 1 buah bunga lawang, 3 kapulaga, garam secukupnya"
+    ],
+    "steps": [
+      "Haluskan bawang merah, bawang putih, cabai merah, jahe, lengkuas, kunyit, ketumbar, jintan, dan pala.",
+      "Masak santan bersama bumbu halus, daun kunyit, serai, daun jeruk, daun salam, asam kandis, dan rempah kering sambil terus diaduk hingga mendidih dan keluar minyak (kalio).",
+      "Masukkan potongan daging sapi dan garam, masak dengan api sedang sambil sesekali diaduk agar dasar wajan tidak gosong.",
+      "Saat kuah mengental (tahap kalio cokelat muda), kecilkan api dan aduk lebih sering hingga santan benar-benar mengering dan berubah menjadi cokelat gelap (rendang).",
+      "Angkat dan sajikan bersama nasi putih hangat, daun singkong rebus, dan sambal ijo."
+    ],
+    "tips": "Gunakan kelapa tua untuk santan perasan kental dan masak dengan api kecil di tahap akhir agar keluar minyak kelapa alami yang membuat rendang awet dan harum."
+  },
+  "rujak_cingur": {
+    "index": 26,
+    "name": "Rujak Cingur",
+    "region": "Surabaya, Jawa Timur",
+    "category": "Salad & Segar",
+    "prep_time": "30 menit",
+    "cook_time": "45 menit",
+    "servings": "3-4 porsi",
+    "difficulty": "Sedang",
+    "description": "Kuliner ikonik Surabaya berisi irisan cingur (moncong sapi rebus), buah-buahan segar, sayuran rebus, tahu, tempe, dan lontong yang disiram bumbu petis udang dan pisang batu ulek.",
+    "ingredients": [
+      "250 gr cingur sapi, rebus empuk dengan jahe, daun salam, garam, lalu goreng sebentar & potong",
+      "Sayur & buah: kangkung rebus, taoge rebus, timun, bengkuang, nanas, mangga muda, kedondong",
+      "Pelengkap: lontong, tahu goreng, tempe goreng, kerupuk putih/uyel",
+      "Bumbu ulek: 3 sdm petis udang kualitas baik, 4 sdm kacang tanah goreng, 1/2 buah pisang batu muda (iris tipis), cabai rawit sesuai selera, 1 sdt asam jawa, 2 sdm gula merah, sejumput terasi bakar, garam, air matang secukupnya"
+    ],
+    "steps": [
+      "Ulek cabai rawit, terasi, garam, irisan pisang batu muda, dan gula merah di atas cobek besar hingga halus.",
+      "Masukkan kacang tanah goreng, ulek kasar lalu tambahkan petis udang, air asam jawa, dan air matang sedikit demi sedikit hingga saus kental homogen.",
+      "Masukkan potongan cingur, tahu, tempe, sayuran rebus, buah-buahan, dan lontong ke atas cobek atau piring saji.",
+      "Aduk rata seluruh isian dengan bumbu petis hingga terbalut sempurna.",
+      "Sajikan segera bersama kerupuk putih."
+    ],
+    "tips": "Pisang batu muda (pisang klutuk) memberi rasa sepat khas yang menyeimbangkan rasa manis gurih dari petis udang Surabaya."
+  },
+  "sate": {
+    "index": 27,
+    "name": "Sate Ayam Bumbu Kacang",
+    "region": "Madura / Nusantara",
+    "category": "Makanan Utama",
+    "prep_time": "30 menit",
+    "cook_time": "20 menit",
+    "servings": "4 porsi (20-25 tusuk)",
+    "difficulty": "Mudah",
+    "description": "Potongan daging ayam tusuk yang dibakar di atas bara arang hingga harum smoky, disajikan dengan siraman saus kacang halus gurih manis, kecap manis, irisan bawang merah, dan lontong.",
+    "ingredients": [
+      "500 gr dada/paha ayam fillet, potong dadu",
+      "25 tusuk sate (rendam air agar tidak mudah terbakar)",
+      "Marinasi/olesan: 3 sdm kecap manis, 2 sdm minyak goreng, 2 siung bawang putih halus, 1/2 sdt ketumbar",
+      "Saus kacang: 200 gr kacang tanah goreng, 4 butir kemiri sangrai, 3 siung bawang putih, 4 buah cabai merah, 2 sdm gula merah, 2 sdm kecap manis, 300 ml air, garam",
+      "Pelengkap: lontong, irisan bawang merah mentah, irisan cabai rawit, jeruk limau"
+    ],
+    "steps": [
+      "Tusuk potongan ayam ke tusuk sate (4-5 potong per tusuk).",
+      "Haluskan semua bahan saus kacang lalu masak bersama air hingga mengental dan mengeluarkan minyak, sisihkan.",
+      "Campurkan 2 sdm saus kacang ke dalam bahan olesan kecap manis. Lumuri sate ayam dengan olesan ini.",
+      "Bakar sate di atas bara api/panggangan sambil dibolak-balik dan dioles bumbu hingga matang kecokelatan.",
+      "Tata sate di piring, siram dengan saus kacang, kucuri kecap manis dan perasan jeruk limau, lalu taburi bawang merah dan cabai rawit iris."
+    ],
+    "tips": "Menggunakan bagian paha ayam membuat tekstur daging sate tetap empuk dan tidak kering setelah dibakar."
+  },
+  "soerabi": {
+    "index": 28,
+    "name": "Soerabi (Serabi) Kinca / Oncom",
+    "region": "Bandung / Solo, Jawa",
+    "category": "Jajanan & Kue",
+    "prep_time": "40 menit",
+    "cook_time": "25 menit",
+    "servings": "10 buah",
+    "difficulty": "Sedang",
+    "description": "Panekuk tradisional berbahan tepung beras dan santan yang dipanggang di cetakan tanah liat hingga berserat di bagian dalam, nikmat disantap dengan kuah kinca gula merah atau topping oncom.",
+    "ingredients": [
+      "200 gr tepung beras & 50 gr tepung terigu",
+      "1 sdt ragi instan & 1/2 sdt baking powder",
+      "500 ml santan sedang (rebus dengan daun pandan, biarkan hangat suam-suam kuku)",
+      "1 butir telur kocok lepas, 2 sdm gula pasir, 1/2 sdt garam",
+      "Kuah Kinca: 150 gr gula merah, 250 ml santan, 2 lembar daun pandan, 1/4 sdt garam, 1 sdt maizena (opsional)",
+      "Topping gurih alternatif: tumisan oncom pedas / keju parut"
+    ],
+    "steps": [
+      "Campur tepung beras, tepung terigu, gula pasir, garam, dan ragi instan.",
+      "Masukkan telur dan santan hangat sedikit demi sedikit sambil diaduk/dikeplok dengan whisk selama 5 menit hingga adonan licin, lalu diamkan 30 menit hingga berbusa.",
+      "Panaskan cetakan serabi (tanah liat atau teflon kecil), oles tipis minyak/kelapa parut. Aduk adonan dengan baking powder lalu tuang 1 sendok sayur.",
+      "Biarkan hingga muncul pori-pori/lubang di permukaan, lalu tutup cetakan dan masak dengan api kecil hingga matang tidak basah.",
+      "Kuah Kinca: rebus santan, gula merah, pandan, dan garam hingga larut mendidih. Sajikan soerabi hangat dengan siraman kinca manis."
+    ],
+    "tips": "Mengeplok (mengocok ke atas) adonan cukup lama membantu memasukkan udara sehingga serabi berserat cantik."
+  },
+  "soto": {
+    "index": 29,
+    "name": "Soto Ayam Lamongan",
+    "region": "Lamongan, Jawa Timur",
+    "category": "Sup & Berkuah",
+    "prep_time": "25 menit",
+    "cook_time": "45 menit",
+    "servings": "5 porsi",
+    "difficulty": "Sedang",
+    "description": "Sup ayam berkuah kuning bening harum rempah serai dan kunyit yang disempurnakan taburan bubuk koya udang gurih, soun, kol, telur rebus, dan jeruk nipis.",
+    "ingredients": [
+      "1/2 ekor ayam kampung/negeri, rebus dalam 2 liter air untuk kaldu lalu suwir",
+      "Bumbu halus: 8 bawang merah, 5 bawang putih, 4 cm kunyit bakar, 3 cm jahe, 4 kemiri sangrai, 1 sdt ketumbar, 1/2 sdt merica",
+      "2 batang serai, 4 lembar daun jeruk, 2 lembar daun salam, 3 cm lengkuas",
+      "Koya gurih: 6 kerupuk udang goreng + 2 sdm bawang putih goreng, haluskan bersama",
+      "Pelengkap: soun seduh, kol iris halus, taoge, telur rebus, seledri, bawang goreng, sambal rawit rebus, jeruk nipis"
+    ],
+    "steps": [
+      "Tumis bumbu halus bersama serai, lengkuas, daun jeruk, dan daun salam hingga harum dan matang.",
+      "Masukkan tumisan bumbu ke dalam rebusan kaldu ayam, bumbui garam dan sedikit gula. Masak dengan api sedang 15 menit hingga meresap, lalu angkat ayam untuk digoreng sebentar dan disuwir.",
+      "Haluskan kerupuk udang goreng dan bawang putih goreng menjadi bubuk koya.",
+      "Tata soun, irisan kol, taoge, suwiran ayam, dan irisan telur rebus di dalam mangkuk.",
+      "Siram kuah soto panas, taburi bubuk koya, seledri, bawang goreng, serta beri perasan jeruk nipis dan sambal."
+    ],
+    "tips": "Membakar kunyit dan menyangrai kemiri sebelum diulek menghilangkan aroma langu dan membuat kuah soto jauh lebih harum."
+  },
+  "tahu_telur": {
+    "index": 30,
+    "name": "Tahu Telur Surabaya",
+    "region": "Surabaya / Jawa Timur",
+    "category": "Makanan Utama",
+    "prep_time": "15 menit",
+    "cook_time": "15 menit",
+    "servings": "2 porsi",
+    "difficulty": "Mudah",
+    "description": "Tahu putih yang didadar bersama kocokan telur hingga garing bersarang di pinggirnya, lalu disiram saus petis kacang manis pedas dengan taburan taoge, seledri, dan kerupuk.",
+    "ingredients": [
+      "200 gr tahu putih, potong dadu kecil",
+      "3 butir telur ayam",
+      "1 batang daun bawang iris tipis, 1/4 sdt lada, 1/2 sdt garam",
+      "Saus Petis Kacang: 3 sdm kacang tanah goreng, 1 sdm petis udang, 1 siung bawang putih goreng, 3 cabai rawit, 2 sdm kecap manis, 100 ml air hangat, 1/2 sdt air asam jawa",
+      "Pelengkap: 50 gr taoge rebus sebentar, irisan timun, seledri iris, bawang goreng, kerupuk kanji/udang, lontong (opsional)"
+    ],
+    "steps": [
+      "Kocok lepas telur bersama daun bawang, garam, dan lada, lalu masukkan potongan tahu dadu dan aduk perlahan.",
+      "Panaskan minyak agak banyak di wajan/teflon, tuang adonan tahu telur dan goreng hingga kedua sisi cokelat keemasan dan renyah.",
+      "Haluskan kacang goreng, bawang putih goreng, cabai rawit, dan petis udang, tambahkan kecap manis, air asam jawa, dan air hangat hingga saus kental.",
+      "Taruh dadar tahu telur (dan potongan lontong jika suka) di atas piring, siram dengan saus petis kacang.",
+      "Taburi taoge, seledri, bawang goreng, dan lengkapi dengan kerupuk."
+    ],
+    "tips": "Menggoreng tahu telur dengan minyak yang cukup panas dan agak banyak menghasilkan pinggiran telur yang renyah keriting."
+  },
+  "burger": {
+    "index": 31,
+    "name": "Beef Burger Klasik",
+    "region": "Internasional / Amerika",
+    "category": "Makanan Utama",
+    "prep_time": "15 menit",
+    "cook_time": "12 menit",
+    "servings": "2 porsi",
+    "difficulty": "Mudah",
+    "description": "Roti bun brioche panggang berisi patty daging sapi juicy, keju cheddar leleh, selada renyah, tomat, acar timun, dan saus burger spesial.",
+    "ingredients": [
+      "2 buah roti bun burger, belah dua dan oles tipis mentega",
+      "250 gr daging sapi giling (dengan 20% lemak agar juicy)",
+      "2 lembar keju cheddar / red cheddar slice",
+      "2 lembar daun selada, 4 iris tomat merah, irisan bawang bombai & acar timun (pickles)",
+      "Bumbu patty: 1/2 sdt garam, 1/2 sdt lada hitam tumbuk, 1/2 sdt bawang putih bubuk",
+      "Saus burger: 3 sdm mayones, 1.5 sdm saus tomat, 1 sdm saus sambal/mustard, 1 sdt acar cincang"
+    ],
+    "steps": [
+      "Campurkan bahan saus burger dalam mangkuk kecil, aduk rata dan sisihkan.",
+      "Bentuk daging sapi giling menjadi 2 bulatan pipih agak lebar (lebih lebar dari roti karena daging akan menyusut saat dimasak), buat sedikit cekungan di tengahnya, lalu bumbui garam, lada hitam, dan bawang putih bubuk di kedua sisi.",
+      "Panggang bagian dalam roti bun di teflon panas hingga kecokelatan, angkat.",
+      "Masak patty di wajan/teflon sangat panas selama 2-3 menit tiap sisi tanpa ditekan-tekan; letakkan keju slice di atas patty saat sisi kedua hampir matang lalu tutup wajan 30 detik agar keju meleleh.",
+      "Susun roti bawah, saus burger, selada, tomat, patty berkeju, bawang bombai, acar, saus lagi, lalu tutup dengan roti atas."
+    ],
+    "tips": "Jangan menekan patty dengan spatula saat dipanggang karena sari daging (juices) akan keluar dan membuat burger kering."
+  },
+  "french_fries": {
+    "index": 32,
+    "name": "French Fries (Kentang Goreng Renyah)",
+    "region": "Internasional / Belgia-Prancis",
+    "category": "Jajanan & Kue",
+    "prep_time": "25 menit",
+    "cook_time": "15 menit",
+    "servings": "3 porsi",
+    "difficulty": "Mudah",
+    "description": "Potongan kentang goreng memanjang yang renyah keemasan di luar dan lembut pulen di dalam menggunakan teknik double-fry, disajikan dengan saus sambal, saus tomat, atau mayones.",
+    "ingredients": [
+      "500 gr kentang tes / kentang russet ukuran besar, kupas & potong memanjang (stick)",
+      "1 liter air dingin + 1 sdm garam + 1 sdm cuka putih (untuk merendam)",
+      "1 liter minyak goreng untuk deep frying",
+      "1/2 sdt garam halus & sejumput bubuk bawang putih / oregano (opsional)",
+      "Pelengkap: saus tomat, saus sambal, atau saus keju"
+    ],
+    "steps": [
+      "Rendam potongan kentang dalam air garam dan cuka selama 20-30 menit untuk mengurangi pati berlebih, lalu tiriskan dan keringkan benar-benar memakai tisu dapur.",
+      "Goreng tahap pertama (blanching) dalam minyak bersuhu sedang (± 150°C) selama 4-5 menit hingga kentang matang lembut namun masih pucat, angkat dan tiriskan hingga dingin (atau bekukan 30 menit).",
+      "Panaskan minyak hingga suhu lebih tinggi (± 185°C), goreng kembali kentang selama 2-3 menit sampai kuning keemasan dan renyah.",
+      "Angkat, tiriskan di atas rak kawat atau tisu, segera taburi garam halus selagi panas agar menempel rata.",
+      "Sajikan hangat bersama saus tomat dan saus sambal."
+    ],
+    "tips": "Teknik menggoreng dua kali (double-fry) dan mengeringkan kentang sebelum digoreng adalah kunci agar french fries tetap renyah dan tidak cepat melempem."
+  },
+  "ikan_goreng": {
+    "index": 33,
+    "name": "Ikan Goreng Bumbu Kuning",
+    "region": "Nusantara",
+    "category": "Makanan Utama",
+    "prep_time": "20 menit",
+    "cook_time": "15 menit",
+    "servings": "3-4 porsi",
+    "difficulty": "Mudah",
+    "description": "Ikan segar (nila, gurame, atau kembung) yang dimarinasi bumbu kuning kunyit ketumbar lalu digoreng kering renyah di luar dan lembut di dalam, cocok disantap bersama sambal terasi atau kecap.",
+    "ingredients": [
+      "2 ekor ikan nila / gurame / kembung (± 700 gr), bersihkan & kerat-kerat badannya",
+      "1 buah jeruk nipis & 1 sdt garam (untuk menghilangkan bau amis)",
+      "Bumbu halus: 4 siung bawang putih, 3 cm kunyit bakar, 1 sdm ketumbar sangrai, 2 cm jahe, 1 sdt garam",
+      "500 ml minyak goreng",
+      "Pelengkap: nasi putih hangat, sambal terasi/tomat, lalapan timun & kemangi"
+    ],
+    "steps": [
+      "Lumuri ikan dengan air jeruk nipis dan garam, diamkan 10 menit lalu bilas bersih dan tiriskan.",
+      "Balurkan bumbu halus ke seluruh permukaan dan sela-sela keratan ikan, diamkan minimal 20 menit agar bumbu meresap.",
+      "Panaskan minyak cukup banyak di wajan. Taburkan 1 sdt tepung terigu ke dalam minyak panas (opsional, agar minyak tidak meletup dan ikan tidak lengket).",
+      "Goreng ikan dengan api sedang hingga satu sisi kering keemasan dan kokoh, baru balik satu kali agar daging ikan tidak hancur.",
+      "Angkat, tiriskan minyaknya, dan sajikan selagi hangat dengan sambal serta lalapan."
+    ],
+    "tips": "Tunggu hingga bagian bawah ikan benar-benar kering dan mudah terlepas dari wajan sebelum membaliknya supaya kulit ikan tidak sobek."
+  },
+  "mie_goreng": {
+    "index": 34,
+    "name": "Mie Goreng Jawa Spesial",
+    "region": "Nusantara (Jawa)",
+    "category": "Makanan Utama",
+    "prep_time": "15 menit",
+    "cook_time": "12 menit",
+    "servings": "2-3 porsi",
+    "difficulty": "Mudah",
+    "description": "Mi telur kenyal yang dimasak dengan bumbu bawang kemiri gurih, kecap manis, telur orak-arik, suwiran ayam/bakso, serta sayuran sawi hijau dan kol.",
+    "ingredients": [
+      "200 gr mi telur kering, rebus hingga al dente, tiriskan lalu beri 1 sdm minyak agar tidak lengket",
+      "2 butir telur ayam",
+      "100 gr dada ayam suwir / bakso iris",
+      "100 gr sawi hijau (caisim) & 75 gr kol, potong-potong",
+      "Bumbu halus: 4 butir bawang merah, 3 siung bawang putih, 2 butir kemiri sangrai, 1/2 sdt merica butiran",
+      "3 sdm kecap manis, 1 sdm saus tiram, 1/2 sdt kecap asin, 1 batang daun bawang, garam, gula, bawang goreng"
+    ],
+    "steps": [
+      "Panaskan sedikit minyak, buat telur orak-arik lalu sisihkan di pinggir wajan.",
+      "Tumis bumbu halus hingga harum matang, masukkan ayam/bakso serta batang sawi, aduk sebentar.",
+      "Masukkan mi rebus, kecap manis, saus tiram, kecap asin, garam, dan sedikit gula.",
+      "Besarkan api lalu aduk cepat hingga bumbu dan kecap meresap rata ke dalam mi.",
+      "Masukkan daun sawi, kol, dan irisan daun bawang, masak sebentar hingga sayur layu segar. Sajikan hangat dengan taburan bawang goreng dan acar timun."
+    ],
+    "tips": "Merebus mi jangan terlalu lembek (cukup 3/4 matang) dan langsung bilas/lumuri sedikit minyak agar mi tetap kenyal terurai saat ditumis."
+  },
+  "pizza": {
+    "index": 35,
+    "name": "Pizza Margherita / Pepperoni Rumahan",
+    "region": "Internasional / Italia",
+    "category": "Makanan Utama",
+    "prep_time": "60 menit (proofing)",
+    "cook_time": "15 menit",
+    "servings": "1 loyang besar (8 potong)",
+    "difficulty": "Sedang",
+    "description": "Roti pizza tipis renyah di pinggir dan empuk di tengah berlumur saus tomat basil gurih, keju mozzarella meleleh, dan topping sosis/pepperoni atau daun basil segar.",
+    "ingredients": [
+      "Adonan roti: 250 gr tepung terigu protein tinggi, 150 ml air hangat, 1 sdt ragi instan, 1 sdt gula, 1/2 sdt garam, 2 sdm minyak zaitun",
+      "Saus tomat: 150 gr tomat segar/tomat kaleng halus, 2 siung bawang putih cincang, 1 sdm minyak zaitun, 1 sdt oregano kering, garam & gula secukupnya",
+      "150 gr keju mozzarella parut",
+      "Topping: irisan pepperoni/sosis sapi, paprika, bawang bombai, atau daun basil segar"
+    ],
+    "steps": [
+      "Larutkan ragi dan gula dalam air hangat, diamkan 5 menit hingga berbuih. Campurkan ke tepung terigu, garam, dan minyak zaitun, uleni hingga kalis elastis lalu diamkan 45-60 menit sampai mengembang 2x lipat.",
+      "Untuk saus: tumis bawang putih dengan minyak zaitun, masukkan tomat halus, oregano, garam, dan sedikit gula, masak hingga mengental.",
+      "Kempiskan adonan, pipihkan bulat di atas loyang beroles tipis minyak/taburan tepung jagung, tusuk-tusuk bagian tengahnya dengan garpu.",
+      "Oleskan saus tomat secara merata, taburi keju mozzarella, lalu susun topping pilihan.",
+      "Panggang dalam oven yang sudah dipanaskan pada suhu tinggi (220°C-230°C) selama 12-15 menit hingga pinggiran roti keemasan dan keju meleleh berbuih."
+    ],
+    "tips": "Memanaskan oven terlebih dahulu hingga sangat panas (220°C+) menghasilkan pinggiran pizza yang renyah tanpa membuat bagian tengahnya kering."
+  }
+}
